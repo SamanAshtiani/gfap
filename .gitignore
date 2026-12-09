@@ -1,0 +1,28 @@
+# Local project and R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.DS_Store
+
+# Private inputs, outputs, and audit records
+data/
+private/
+outputs/
+gfap_audit_*/
+PRIVATE_*
+REVIEW_*
+*.sav
+*.zsav
+*.sas7bdat
+*.dta
+*.rds
+*.rda
+*.parquet
+*.feather
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.zip
